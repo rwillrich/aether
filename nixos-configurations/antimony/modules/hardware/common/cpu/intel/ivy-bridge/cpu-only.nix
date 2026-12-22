@@ -1,0 +1,1 @@
+{ imports = [ ../cpu-only.nix ]; }
